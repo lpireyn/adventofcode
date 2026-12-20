@@ -4,6 +4,8 @@
 
 #![allow(dead_code)]
 
+mod aoc2026;
+
 use std::path::PathBuf;
 
 const INPUT_DIR: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/../input");
