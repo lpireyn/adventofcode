@@ -1,0 +1,79 @@
+# Cargo package manifest
+# https://doc.rust-lang.org/cargo/reference/manifest.html
+
+# Package configuration
+# https://doc.rust-lang.org/cargo/reference/manifest.html#the-package-section
+[package]
+name = "aoc"
+version = "1.0.0"
+authors = ["Laurent Pireyn <laurent@pireyn.be>"]
+edition = "2024"
+# TODO: Determine the actual MSRV
+rust-version = "1.95.0"
+description = "Advent of Code"
+readme = true
+repository = "https://github.com/lpireyn/adventofcode"
+license = "Unlicense"
+keywords = ["advent-of-code"]
+# https://crates.io/category_slugs
+categories = ["games"]
+
+# Binaries configuration
+# https://doc.rust-lang.org/cargo/reference/cargo-targets.html#binaries
+
+# Library configuration
+# https://doc.rust-lang.org/cargo/reference/cargo-targets.html#library
+[lib]
+
+# Dependencies
+# https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html
+[dependencies]
+
+# Development dependencies
+# https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html#development-dependencies
+[dev-dependencies]
+
+# Build dependencies
+# https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html#build-dependencies
+[build-dependencies]
+
+# Lints
+# https://doc.rust-lang.org/cargo/reference/manifest.html#the-lints-section
+
+# Rust lints
+# https://doc.rust-lang.org/rustc/lints/index.html
+[workspace.lints.rust]
+
+# Clippy lints
+# https://rust-lang.github.io/rust-clippy/stable/index.html
+[workspace.lints.clippy]
+correctness = "warn"
+suspicious = "warn"
+complexity = "warn"
+perf = "warn"
+style = "warn"
+pedantic = "warn"
+cargo = "warn"
+
+# Profiles
+# https://doc.rust-lang.org/cargo/reference/profiles.html
+
+# Development profile
+# https://doc.rust-lang.org/cargo/reference/profiles.html#dev
+[profile.dev]
+
+# Release profile
+# https://doc.rust-lang.org/cargo/reference/profiles.html#release
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+panic = "abort"
+
+# Test profile
+# https://doc.rust-lang.org/cargo/reference/profiles.html#test
+[profile.test]
+
+# Benchmark profile
+# https://doc.rust-lang.org/cargo/reference/profiles.html#bench
+[profile.bench]

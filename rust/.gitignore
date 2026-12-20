@@ -1,0 +1,6 @@
+# Git ignored paths
+# https://git-scm.com/docs/gitignore
+
+# Cargo
+/target/
+/Cargo.lock
